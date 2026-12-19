@@ -1,5 +1,7 @@
 # A proof of Swisher's (K.3) supercongruence (Conjecture 5.2 of Li and Wang)
 
+Zenodo (permanent record of the note): [doi.org/10.5281/zenodo.25424138](https://doi.org/10.5281/zenodo.25424138)
+
 Note: [PDF](paper/Fong-Swisher-K3.pdf). Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
 
 **Source.** Li and Wang, *q-Analogues of Van Hamme's (K.2) supercongruence and its refinement*, arXiv:2612.20892, Conjecture 5.2 (Swisher's (K.3)).
